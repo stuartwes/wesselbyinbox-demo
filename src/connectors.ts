@@ -16,14 +16,19 @@ export interface InboxConnectorConfig {
 }
 
 export function createInboxConnector(config: InboxConnectorConfig): InboxConnector {
-  return {
+  const connector: InboxConnector = {
     provider: config.provider,
     displayName: config.displayName,
     readIncoming: config.readIncoming,
     createDraftReply: config.createDraftReply,
-    markAsRead: config.markAsRead ?? (() => Promise.resolve()),
-    escalate: config.escalate
+    markAsRead: config.markAsRead ?? (() => Promise.resolve())
   };
+
+  if (config.escalate) {
+    connector.escalate = config.escalate;
+  }
+
+  return connector;
 }
 
 export class InMemoryInboxConnector implements InboxConnector {
