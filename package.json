@@ -1,0 +1,27 @@
+{
+  "name": "wesselbyinbox-demo",
+  "version": "0.1.0",
+  "description": "The Inbox Wesselby: an inbox agent that classifies, drafts, and escalates customer email.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "test": "tsx --test tests/**/*.test.ts",
+    "check": "npm run build && npm test"
+  },
+  "keywords": [
+    "agent",
+    "email",
+    "inbox",
+    "gmail",
+    "outlook",
+    "customer-support"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
