@@ -20,6 +20,7 @@ export interface EmailMessage {
   body: string;
   receivedAt: Date;
   threadId?: string;
+  headers?: Record<string, string>;
 }
 
 export interface EmailClassification {

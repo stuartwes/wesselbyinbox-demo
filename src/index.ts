@@ -23,3 +23,11 @@ export {
   inboxProviders,
   type InboxConnectorConfig
 } from "./connectors.js";
+
+export {
+  GmailInboxConnector,
+  createGmailConnectorFromEnv,
+  encodeRfc822Message,
+  mapGmailMessage,
+  type GmailInboxConnectorOptions
+} from "./gmail.js";
